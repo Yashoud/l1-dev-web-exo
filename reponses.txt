@@ -1,0 +1,4 @@
+le dossier de travail contient les fichiers actuels,lindex prepare les modification et lhistorique enregistre les versions definitives
+git status permet de voir quels fichiers sont modifies ou prets à etre valides
+un message clair explique le but des modification pour faciliter le suivi du projet
+git gere les  versions en local,tandis que github est une plateforme en ligne pour les partager
